@@ -1,1 +1,1 @@
-In this folder we have a dbconnection.js file (MySQL connection module): This code is for connecting to a MySQL database using the MySQL library, the module exports the function (connectToDB) that we called to start the connection, and provides feedback on the success or failure of the connection attempt through the module logs control.v
+--
