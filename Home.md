@@ -1,0 +1,1 @@
+Welcome to the GreenThumb wiki- Empowering Urban Gardening and	Sustainable Living!
